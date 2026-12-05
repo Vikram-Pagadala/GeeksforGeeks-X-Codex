@@ -1,0 +1,1124 @@
+{
+  "nextOrderId": 1019,
+  "nextSettlementId": 515,
+  "products": [
+    {
+      "id": 1,
+      "sku": "GRN-001",
+      "name": "Indrayani Basmati Rice 5kg",
+      "category": "Staples & Grains",
+      "unit": "bag",
+      "hsn": "1006",
+      "price": 640,
+      "stock": 18,
+      "reserved": 2,
+      "reorderLevel": 10
+    },
+    {
+      "id": 2,
+      "sku": "GRN-002",
+      "name": "Unpolished Toor Dal 1kg",
+      "category": "Staples & Grains",
+      "unit": "pkt",
+      "hsn": "0713",
+      "price": 165,
+      "stock": 28,
+      "reserved": 0,
+      "reorderLevel": 15
+    },
+    {
+      "id": 3,
+      "sku": "GRN-003",
+      "name": "Kolhapuri Thick Poha 500g",
+      "category": "Staples & Grains",
+      "unit": "pkt",
+      "hsn": "1104",
+      "price": 48,
+      "stock": 35,
+      "reserved": 0,
+      "reorderLevel": 20
+    },
+    {
+      "id": 4,
+      "sku": "OIL-001",
+      "name": "Cold-Pressed Sunflower Oil 1L",
+      "category": "Oils & Spices",
+      "unit": "btl",
+      "hsn": "1512",
+      "price": 190,
+      "stock": 22,
+      "reserved": 4,
+      "reorderLevel": 12
+    },
+    {
+      "id": 5,
+      "sku": "OIL-002",
+      "name": "Cold-Pressed Groundnut Oil 5L",
+      "category": "Oils & Spices",
+      "unit": "jar",
+      "hsn": "1508",
+      "price": 1120,
+      "stock": 9,
+      "reserved": 1,
+      "reorderLevel": 8
+    },
+    {
+      "id": 6,
+      "sku": "DRY-001",
+      "name": "A2 Gir Cow Ghee 500ml",
+      "category": "Dairy & Ghee",
+      "unit": "jar",
+      "hsn": "0405",
+      "price": 450,
+      "stock": 1,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 7,
+      "sku": "DRY-002",
+      "name": "Pasteurized Table Butter 500g",
+      "category": "Dairy & Ghee",
+      "unit": "box",
+      "hsn": "0405",
+      "price": 260,
+      "stock": 24,
+      "reserved": 0,
+      "reorderLevel": 10
+    },
+    {
+      "id": 8,
+      "sku": "BEV-001",
+      "name": "Assam CTC Masala Chai 250g",
+      "category": "Beverages & Packaged",
+      "unit": "pkt",
+      "hsn": "0902",
+      "price": 140,
+      "stock": 42,
+      "reserved": 0,
+      "reorderLevel": 15
+    },
+    {
+      "id": 9,
+      "sku": "BEV-002",
+      "name": "Filter Coffee Decoction Blend 500g",
+      "category": "Beverages & Packaged",
+      "unit": "pkt",
+      "hsn": "0901",
+      "price": 310,
+      "stock": 15,
+      "reserved": 0,
+      "reorderLevel": 8
+    },
+    {
+      "id": 10,
+      "sku": "GRN-004",
+      "name": "Organic Kolhapuri Jaggery 1kg",
+      "category": "Staples & Grains",
+      "unit": "block",
+      "hsn": "1701",
+      "price": 85,
+      "stock": 0,
+      "reserved": 0,
+      "reorderLevel": 15
+    },
+    {
+      "id": 11,
+      "sku": "SPC-001",
+      "name": "Byadgi Kashmiri Chilli Powder 500g",
+      "category": "Oils & Spices",
+      "unit": "pkt",
+      "hsn": "0904",
+      "price": 220,
+      "stock": 4,
+      "reserved": 3,
+      "reorderLevel": 10
+    },
+    {
+      "id": 12,
+      "sku": "BEV-003",
+      "name": "Kokum Sherbet Concentrate 750ml",
+      "category": "Beverages & Packaged",
+      "unit": "btl",
+      "hsn": "2106",
+      "price": 180,
+      "stock": 14,
+      "reserved": 0,
+      "reorderLevel": 6
+    },
+    {
+      "id": 13,
+      "sku": "DEMO-013",
+      "name": "Assam Tea Blend 100g",
+      "category": "Beverages & Packaged",
+      "hsn": "0902",
+      "unit": "packet",
+      "price": 75,
+      "stock": 49,
+      "reserved": 2,
+      "reorderLevel": 8
+    },
+    {
+      "id": 14,
+      "sku": "DEMO-014",
+      "name": "Nilgiri Leaf Tea 200g",
+      "category": "Beverages & Packaged",
+      "hsn": "0902",
+      "unit": "packet",
+      "price": 110,
+      "stock": 48,
+      "reserved": 2,
+      "reorderLevel": 8
+    },
+    {
+      "id": 15,
+      "sku": "DEMO-015",
+      "name": "Masala Chai Blend 250g",
+      "category": "Beverages & Packaged",
+      "hsn": "0902",
+      "unit": "packet",
+      "price": 145,
+      "stock": 47,
+      "reserved": 2,
+      "reorderLevel": 8
+    },
+    {
+      "id": 16,
+      "sku": "DEMO-016",
+      "name": "Strong Breakfast Tea 500g",
+      "category": "Beverages & Packaged",
+      "hsn": "0902",
+      "unit": "packet",
+      "price": 240,
+      "stock": 49,
+      "reserved": 2,
+      "reorderLevel": 8
+    },
+    {
+      "id": 17,
+      "sku": "DEMO-017",
+      "name": "Cardamom Tea 100g",
+      "category": "Beverages & Packaged",
+      "hsn": "0902",
+      "unit": "packet",
+      "price": 95,
+      "stock": 48,
+      "reserved": 2,
+      "reorderLevel": 8
+    },
+    {
+      "id": 18,
+      "sku": "DEMO-018",
+      "name": "Filter Coffee Blend 250g",
+      "category": "Beverages & Packaged",
+      "hsn": "0901",
+      "unit": "packet",
+      "price": 195,
+      "stock": 47,
+      "reserved": 2,
+      "reorderLevel": 8
+    },
+    {
+      "id": 19,
+      "sku": "DEMO-019",
+      "name": "Arabica Coffee Beans 250g",
+      "category": "Beverages & Packaged",
+      "hsn": "0901",
+      "unit": "packet",
+      "price": 360,
+      "stock": 49,
+      "reserved": 2,
+      "reorderLevel": 8
+    },
+    {
+      "id": 20,
+      "sku": "DEMO-020",
+      "name": "Instant Coffee 100g",
+      "category": "Beverages & Packaged",
+      "hsn": "0901",
+      "unit": "jar",
+      "price": 225,
+      "stock": 48,
+      "reserved": 2,
+      "reorderLevel": 8
+    },
+    {
+      "id": 21,
+      "sku": "DEMO-021",
+      "name": "Cold Brew Concentrate 500ml",
+      "category": "Beverages & Packaged",
+      "hsn": "2106",
+      "unit": "bottle",
+      "price": 280,
+      "stock": 47,
+      "reserved": 2,
+      "reorderLevel": 8
+    },
+    {
+      "id": 22,
+      "sku": "DEMO-022",
+      "name": "Kokum Drink Syrup 750ml",
+      "category": "Beverages & Packaged",
+      "hsn": "2106",
+      "unit": "bottle",
+      "price": 210,
+      "stock": 49,
+      "reserved": 2,
+      "reorderLevel": 8
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Demo Customer 01",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 5000,
+      "openingBalance": 450,
+      "totalBilled": 1982.01,
+      "totalSettled": 1200,
+      "balance": 1232.01
+    },
+    {
+      "id": 2,
+      "name": "Demo Customer 02",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 4000,
+      "openingBalance": 320,
+      "totalBilled": 0,
+      "totalSettled": 200,
+      "balance": 120
+    },
+    {
+      "id": 3,
+      "name": "Demo Customer 03",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 5000,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0,
+      "balance": 0
+    },
+    {
+      "id": 4,
+      "name": "Demo Customer 04",
+      "phone": "",
+      "type": "Wholesale",
+      "gstin": "",
+      "creditLimit": 15000,
+      "openingBalance": 1200,
+      "totalBilled": 1407,
+      "totalSettled": 1000,
+      "balance": 1607
+    },
+    {
+      "id": 5,
+      "name": "Demo Customer 05",
+      "phone": "",
+      "type": "Wholesale",
+      "gstin": "",
+      "creditLimit": 25000,
+      "openingBalance": 2500,
+      "totalBilled": 2194.5,
+      "totalSettled": 2500,
+      "balance": 2194.5
+    },
+    {
+      "id": 6,
+      "name": "Demo Customer 06",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 500,
+      "totalBilled": 0,
+      "totalSettled": 100,
+      "balance": 400
+    },
+    {
+      "id": 7,
+      "name": "Demo Customer 07",
+      "phone": "",
+      "type": "Wholesale",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 575,
+      "totalBilled": 0,
+      "totalSettled": 125,
+      "balance": 450
+    },
+    {
+      "id": 8,
+      "name": "Demo Customer 08",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 650,
+      "totalBilled": 0,
+      "totalSettled": 150,
+      "balance": 500
+    },
+    {
+      "id": 9,
+      "name": "Demo Customer 09",
+      "phone": "",
+      "type": "Wholesale",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 725,
+      "totalBilled": 0,
+      "totalSettled": 175,
+      "balance": 550
+    },
+    {
+      "id": 10,
+      "name": "Demo Customer 10",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 800,
+      "totalBilled": 0,
+      "totalSettled": 200,
+      "balance": 600
+    },
+    {
+      "id": 11,
+      "name": "Demo Customer 11",
+      "phone": "",
+      "type": "Wholesale",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 875,
+      "totalBilled": 0,
+      "totalSettled": 225,
+      "balance": 650
+    },
+    {
+      "id": 12,
+      "name": "Demo Customer 12",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 950,
+      "totalBilled": 0,
+      "totalSettled": 250,
+      "balance": 700
+    },
+    {
+      "id": 13,
+      "name": "Demo Customer 13",
+      "phone": "",
+      "type": "Wholesale",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 1025,
+      "totalBilled": 0,
+      "totalSettled": 275,
+      "balance": 750
+    },
+    {
+      "id": 14,
+      "name": "Demo Customer 14",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 1100,
+      "totalBilled": 0,
+      "totalSettled": 300,
+      "balance": 800
+    },
+    {
+      "id": 15,
+      "name": "Demo Customer 15",
+      "phone": "",
+      "type": "Wholesale",
+      "gstin": "",
+      "creditLimit": 3000,
+      "openingBalance": 1175,
+      "totalBilled": 0,
+      "totalSettled": 325,
+      "balance": 850
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "date": "28/12/2021",
+      "customer": "Demo Customer 01",
+      "customerId": 1,
+      "paymentMode": "khata",
+      "status": "completed",
+      "items": [
+        {
+          "id": 8,
+          "sku": "BEV-001",
+          "name": "Assam CTC Masala Chai 250g",
+          "hsn": "0902",
+          "price": 140,
+          "qty": 2
+        },
+        {
+          "id": 2,
+          "sku": "GRN-002",
+          "name": "Unpolished Toor Dal 1kg",
+          "hsn": "0713",
+          "price": 165,
+          "qty": 2
+        }
+      ],
+      "coupon": "",
+      "subtotal": 610,
+      "discount": 0,
+      "tax": 66.9,
+      "total": 676.9
+    },
+    {
+      "id": 1002,
+      "date": "05/01/2022",
+      "customer": "Demo Customer 02",
+      "customerId": 2,
+      "paymentMode": "upi",
+      "status": "completed",
+      "items": [
+        {
+          "id": 1,
+          "sku": "GRN-001",
+          "name": "Indrayani Basmati Rice 5kg",
+          "hsn": "1006",
+          "price": 640,
+          "qty": 1
+        },
+        {
+          "id": 4,
+          "sku": "OIL-001",
+          "name": "Cold-Pressed Sunflower Oil 1L",
+          "hsn": "1512",
+          "price": 190,
+          "qty": 2
+        }
+      ],
+      "coupon": "SAVE10",
+      "subtotal": 1020,
+      "discount": 102,
+      "tax": 45.9,
+      "total": 963.9
+    },
+    {
+      "id": 1003,
+      "date": "14/01/2022",
+      "customer": "Walk-in Customer",
+      "customerId": null,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 7,
+          "sku": "DRY-002",
+          "name": "Pasteurized Table Butter 500g",
+          "hsn": "0405",
+          "price": 260,
+          "qty": 1
+        },
+        {
+          "id": 8,
+          "sku": "BEV-001",
+          "name": "Assam CTC Masala Chai 250g",
+          "hsn": "0902",
+          "price": 140,
+          "qty": 1
+        }
+      ],
+      "coupon": "FLAT50",
+      "subtotal": 400,
+      "discount": 50,
+      "tax": 49.35,
+      "total": 399.35
+    },
+    {
+      "id": 1004,
+      "date": "30/01/2022",
+      "customer": "Demo Customer 05",
+      "customerId": 5,
+      "paymentMode": "khata",
+      "status": "completed",
+      "items": [
+        {
+          "id": 5,
+          "sku": "OIL-002",
+          "name": "Cold-Pressed Groundnut Oil 5L",
+          "hsn": "1508",
+          "price": 1120,
+          "qty": 2
+        }
+      ],
+      "coupon": "SAVE10",
+      "subtotal": 2240,
+      "discount": 150,
+      "tax": 104.5,
+      "total": 2194.5
+    },
+    {
+      "id": 1005,
+      "date": "02/02/2022",
+      "customer": "Demo Customer 03",
+      "customerId": 3,
+      "paymentMode": "upi",
+      "status": "completed",
+      "items": [
+        {
+          "id": 1,
+          "sku": "GRN-001",
+          "name": "Indrayani Basmati Rice 5kg",
+          "hsn": "1006",
+          "price": 640,
+          "qty": 1
+        },
+        {
+          "id": 12,
+          "sku": "BEV-003",
+          "name": "Kokum Sherbet Concentrate 750ml",
+          "hsn": "2106",
+          "price": 180,
+          "qty": 2
+        }
+      ],
+      "coupon": "FLAT50",
+      "subtotal": 1000,
+      "discount": 50,
+      "tax": 91.96,
+      "total": 1041.96
+    },
+    {
+      "id": 1006,
+      "date": "18/02/2022",
+      "customer": "Demo Customer 01",
+      "customerId": 1,
+      "paymentMode": "khata",
+      "status": "completed",
+      "items": [
+        {
+          "id": 6,
+          "sku": "DRY-001",
+          "name": "A2 Gir Cow Ghee 500ml",
+          "hsn": "0405",
+          "price": 450,
+          "qty": 2
+        },
+        {
+          "id": 9,
+          "sku": "BEV-002",
+          "name": "Filter Coffee Decoction Blend 500g",
+          "hsn": "0901",
+          "price": 310,
+          "qty": 1
+        }
+      ],
+      "coupon": "WELCOME",
+      "subtotal": 1210,
+      "discount": 60.5,
+      "tax": 155.61,
+      "total": 1305.11
+    },
+    {
+      "id": 1007,
+      "date": "04/03/2022",
+      "customer": "Demo Customer 04",
+      "customerId": 4,
+      "paymentMode": "khata",
+      "status": "pending",
+      "items": [
+        {
+          "id": 6,
+          "sku": "DRY-001",
+          "name": "A2 Gir Cow Ghee 500ml",
+          "hsn": "0405",
+          "price": 450,
+          "qty": 2
+        },
+        {
+          "id": 4,
+          "sku": "OIL-001",
+          "name": "Cold-Pressed Sunflower Oil 1L",
+          "hsn": "1512",
+          "price": 190,
+          "qty": 2
+        }
+      ],
+      "coupon": "",
+      "subtotal": 1280,
+      "discount": 0,
+      "tax": 127,
+      "total": 1407
+    },
+    {
+      "id": 1008,
+      "date": "15/03/2022",
+      "customer": "Walk-in Customer",
+      "customerId": null,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 8,
+          "sku": "BEV-001",
+          "name": "Assam CTC Masala Chai 250g",
+          "hsn": "0902",
+          "price": 140,
+          "qty": 1
+        },
+        {
+          "id": 12,
+          "sku": "BEV-003",
+          "name": "Kokum Sherbet Concentrate 750ml",
+          "hsn": "2106",
+          "price": 180,
+          "qty": 2
+        }
+      ],
+      "coupon": "",
+      "subtotal": 500,
+      "discount": 0,
+      "tax": 90,
+      "total": 590
+    },
+    {
+      "id": 1009,
+      "date": "01/11/2026",
+      "customer": "Demo Customer 06",
+      "customerId": 6,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 13,
+          "sku": "DEMO-013",
+          "name": "Assam Tea Blend 100g",
+          "hsn": "0902",
+          "price": 75,
+          "qty": 1
+        }
+      ],
+      "coupon": "",
+      "subtotal": 75,
+      "discount": 0,
+      "tax": 13.5,
+      "total": 88.5
+    },
+    {
+      "id": 1010,
+      "date": "02/11/2026",
+      "customer": "Demo Customer 07",
+      "customerId": 7,
+      "paymentMode": "upi",
+      "status": "completed",
+      "items": [
+        {
+          "id": 14,
+          "sku": "DEMO-014",
+          "name": "Nilgiri Leaf Tea 200g",
+          "hsn": "0902",
+          "price": 110,
+          "qty": 2
+        }
+      ],
+      "coupon": "",
+      "subtotal": 220,
+      "discount": 0,
+      "tax": 39.6,
+      "total": 259.6
+    },
+    {
+      "id": 1011,
+      "date": "03/11/2026",
+      "customer": "Demo Customer 08",
+      "customerId": 8,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 15,
+          "sku": "DEMO-015",
+          "name": "Masala Chai Blend 250g",
+          "hsn": "0902",
+          "price": 145,
+          "qty": 3
+        }
+      ],
+      "coupon": "",
+      "subtotal": 435,
+      "discount": 0,
+      "tax": 78.3,
+      "total": 513.3
+    },
+    {
+      "id": 1012,
+      "date": "04/11/2026",
+      "customer": "Demo Customer 09",
+      "customerId": 9,
+      "paymentMode": "upi",
+      "status": "pending",
+      "items": [
+        {
+          "id": 16,
+          "sku": "DEMO-016",
+          "name": "Strong Breakfast Tea 500g",
+          "hsn": "0902",
+          "price": 240,
+          "qty": 1
+        }
+      ],
+      "coupon": "",
+      "subtotal": 240,
+      "discount": 0,
+      "tax": 43.2,
+      "total": 283.2
+    },
+    {
+      "id": 1013,
+      "date": "05/11/2026",
+      "customer": "Demo Customer 10",
+      "customerId": 10,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 17,
+          "sku": "DEMO-017",
+          "name": "Cardamom Tea 100g",
+          "hsn": "0902",
+          "price": 95,
+          "qty": 2
+        }
+      ],
+      "coupon": "",
+      "subtotal": 190,
+      "discount": 0,
+      "tax": 34.2,
+      "total": 224.2
+    },
+    {
+      "id": 1014,
+      "date": "06/11/2026",
+      "customer": "Demo Customer 11",
+      "customerId": 11,
+      "paymentMode": "upi",
+      "status": "completed",
+      "items": [
+        {
+          "id": 18,
+          "sku": "DEMO-018",
+          "name": "Filter Coffee Blend 250g",
+          "hsn": "0901",
+          "price": 195,
+          "qty": 3
+        }
+      ],
+      "coupon": "",
+      "subtotal": 585,
+      "discount": 0,
+      "tax": 105.3,
+      "total": 690.3
+    },
+    {
+      "id": 1015,
+      "date": "07/11/2026",
+      "customer": "Demo Customer 12",
+      "customerId": 12,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 19,
+          "sku": "DEMO-019",
+          "name": "Arabica Coffee Beans 250g",
+          "hsn": "0901",
+          "price": 360,
+          "qty": 1
+        }
+      ],
+      "coupon": "",
+      "subtotal": 360,
+      "discount": 0,
+      "tax": 64.8,
+      "total": 424.8
+    },
+    {
+      "id": 1016,
+      "date": "08/11/2026",
+      "customer": "Demo Customer 13",
+      "customerId": 13,
+      "paymentMode": "upi",
+      "status": "pending",
+      "items": [
+        {
+          "id": 20,
+          "sku": "DEMO-020",
+          "name": "Instant Coffee 100g",
+          "hsn": "0901",
+          "price": 225,
+          "qty": 2
+        }
+      ],
+      "coupon": "",
+      "subtotal": 450,
+      "discount": 0,
+      "tax": 81,
+      "total": 531
+    },
+    {
+      "id": 1017,
+      "date": "09/11/2026",
+      "customer": "Demo Customer 14",
+      "customerId": 14,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 21,
+          "sku": "DEMO-021",
+          "name": "Cold Brew Concentrate 500ml",
+          "hsn": "2106",
+          "price": 280,
+          "qty": 3
+        }
+      ],
+      "coupon": "",
+      "subtotal": 840,
+      "discount": 0,
+      "tax": 151.2,
+      "total": 991.2
+    },
+    {
+      "id": 1018,
+      "date": "10/11/2026",
+      "customer": "Demo Customer 15",
+      "customerId": 15,
+      "paymentMode": "upi",
+      "status": "completed",
+      "items": [
+        {
+          "id": 22,
+          "sku": "DEMO-022",
+          "name": "Kokum Drink Syrup 750ml",
+          "hsn": "2106",
+          "price": 210,
+          "qty": 1
+        }
+      ],
+      "coupon": "",
+      "subtotal": 210,
+      "discount": 0,
+      "tax": 37.8,
+      "total": 247.8
+    }
+  ],
+  "settlements": [
+    {
+      "id": 514,
+      "customerId": 15,
+      "customerName": "Demo Customer 15",
+      "date": "20/11/2026",
+      "amount": 325,
+      "mode": "upi",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 513,
+      "customerId": 14,
+      "customerName": "Demo Customer 14",
+      "date": "19/11/2026",
+      "amount": 300,
+      "mode": "neft",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 512,
+      "customerId": 13,
+      "customerName": "Demo Customer 13",
+      "date": "18/11/2026",
+      "amount": 275,
+      "mode": "cash",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 511,
+      "customerId": 12,
+      "customerName": "Demo Customer 12",
+      "date": "17/11/2026",
+      "amount": 250,
+      "mode": "upi",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 510,
+      "customerId": 11,
+      "customerName": "Demo Customer 11",
+      "date": "16/11/2026",
+      "amount": 225,
+      "mode": "neft",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 509,
+      "customerId": 10,
+      "customerName": "Demo Customer 10",
+      "date": "15/11/2026",
+      "amount": 200,
+      "mode": "cash",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 508,
+      "customerId": 9,
+      "customerName": "Demo Customer 09",
+      "date": "14/11/2026",
+      "amount": 175,
+      "mode": "upi",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 507,
+      "customerId": 8,
+      "customerName": "Demo Customer 08",
+      "date": "13/11/2026",
+      "amount": 150,
+      "mode": "neft",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 506,
+      "customerId": 7,
+      "customerName": "Demo Customer 07",
+      "date": "12/11/2026",
+      "amount": 125,
+      "mode": "cash",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 505,
+      "customerId": 6,
+      "customerName": "Demo Customer 06",
+      "date": "11/11/2026",
+      "amount": 100,
+      "mode": "upi",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 501,
+      "customerId": 1,
+      "customerName": "Demo Customer 01",
+      "date": "10/01/2022",
+      "amount": 700,
+      "mode": "upi",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 502,
+      "customerId": 5,
+      "customerName": "Demo Customer 05",
+      "date": "05/02/2022",
+      "amount": 2500,
+      "mode": "neft",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 503,
+      "customerId": 1,
+      "customerName": "Demo Customer 01",
+      "date": "22/02/2022",
+      "amount": 500,
+      "mode": "cash",
+      "note": "Sample settlement"
+    },
+    {
+      "id": 504,
+      "customerId": 4,
+      "customerName": "Demo Customer 04",
+      "date": "01/03/2022",
+      "amount": 1000,
+      "mode": "upi",
+      "note": "Sample settlement"
+    }
+  ],
+  "auditLog": [
+    {
+      "ts": "2026-11-10T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2026-11-09T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2026-11-08T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2026-11-07T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2026-11-06T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2026-11-05T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2026-11-04T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2026-11-03T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2026-11-02T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2026-11-01T12:00:00.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2022-03-15T14:22:10.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2022-03-04T11:10:05.000Z",
+      "action": "ORDER_CREATED",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2022-03-01T16:45:00.000Z",
+      "action": "KHATA_SETTLEMENT",
+      "details": "Sample activity"
+    },
+    {
+      "ts": "2022-02-22T18:05:12.000Z",
+      "action": "KHATA_SETTLEMENT",
+      "details": "Sample activity"
+    }
+  ]
+}
