@@ -58,6 +58,11 @@ function loadDashboardSummary() {
     document.getElementById('kpi-stock-sub').textContent =
       (inv.outOfStockCount || 0) + ' out of stock · ' + (inv.lowStockCount || 0) + ' low stock';
 
+    document.getElementById('home-pending').textContent = s.pendingCount || 0;
+    document.getElementById('home-low-stock').textContent =
+      (inv.outOfStockCount || 0) + (inv.lowStockCount || 0);
+    document.getElementById('home-gst').textContent = s.reconciliationMismatchCount || 0;
+
     document.getElementById('badge-orders').textContent = s.totalOrders;
 
     var alertBtn = document.getElementById('recon-alert-btn');
@@ -473,11 +478,14 @@ function loadGstReconciliation() {
 }
 
 function showTab(which) {
-  var tabs = ['new', 'orders', 'khata', 'audit'];
+  var tabs = ['overview', 'new', 'orders', 'khata', 'audit'];
+  if (tabs.indexOf(which) === -1) which = 'overview';
   for (var i = 0; i < tabs.length; i++) {
     var t = tabs[i];
     document.getElementById('view-' + t).style.display = (t === which) ? '' : 'none';
     document.getElementById('tab-' + t).className = (t === which) ? 'tab-link active' : 'tab-link';
+    if (t === which) document.getElementById('tab-' + t).setAttribute('aria-current', 'page');
+    else document.getElementById('tab-' + t).removeAttribute('aria-current');
   }
   if (which === 'orders') loadOrders();
   if (which === 'khata') loadCustomersDropdown();
@@ -488,11 +496,11 @@ function showTab(which) {
 }
 
 // Event bindings
-document.getElementById('tab-new').onclick = function () { showTab('new'); return false; };
-document.getElementById('tab-orders').onclick = function () { showTab('orders'); return false; };
-document.getElementById('tab-khata').onclick = function () { showTab('khata'); return false; };
-document.getElementById('tab-audit').onclick = function () { showTab('audit'); return false; };
-document.getElementById('recon-alert-btn').onclick = function () { showTab('audit'); };
+window.onhashchange = function () { showTab(window.location.hash.slice(1)); };
+document.getElementById('recon-alert-btn').onclick = function () {
+  window.location.hash = 'audit';
+  showTab('audit');
+};
 
 document.getElementById('pos-search').oninput = function () {
   renderCatalogTable();
@@ -623,3 +631,4 @@ loadProducts();
 loadCustomersDropdown();
 loadDashboardSummary();
 loadGstReconciliation();
+showTab(window.location.hash.slice(1));

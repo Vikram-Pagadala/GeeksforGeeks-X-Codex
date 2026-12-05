@@ -1,6 +1,6 @@
-# ShopLedger
+# GeekDex
 
-ShopLedger is a Node.js/Express point of sale app with inventory, customer credit (khata), GST invoices, and reconciliation reports.
+GeekDex is a Node.js/Express point of sale app with a business overview, inventory, customer credit (khata), GST invoices, and reconciliation reports. The source package retains the `shopledger` name.
 
 ## Run locally
 

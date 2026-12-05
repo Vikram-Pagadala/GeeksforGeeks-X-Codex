@@ -3,17 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ShopLedger — Billing, Inventory &amp; Khata ERP</title>
+  <title>GeekDex — Billing, Inventory &amp; Khata</title>
+  <link rel="icon" type="image/svg+xml" href="img/geekdex-logo.svg">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <div class="brand-logo">SL</div>
+        <div class="brand-logo"><img src="img/geekdex-logo.svg" alt=""></div>
         <div>
           <div class="brand-title">
-            ShopLedger <span class="version-pill">v0.8.4</span>
+            GeekDex <span class="version-pill">v0.8.4</span>
           </div>
           <div class="brand-sub" id="shop-subtitle">Corner Shop Kirana &amp; Wholesale &middot; Sadashiv Peth, Pune</div>
         </div>
@@ -55,7 +56,8 @@
 
     <!-- Navigation Tabs -->
     <nav class="tabs-bar" id="tabs" aria-label="Main navigation">
-      <a href="#new" id="tab-new" class="tab-link active">
+      <a href="#overview" id="tab-overview" class="tab-link active">Overview</a>
+      <a href="#new" id="tab-new" class="tab-link">
         New Order (POS)
       </a>
       <a href="#orders" id="tab-orders" class="tab-link">
@@ -69,8 +71,55 @@
       </a>
     </nav>
 
+    <!-- HOME: BUSINESS OVERVIEW -->
+    <section id="view-overview" class="tab-view">
+      <div class="overview-hero">
+        <div>
+          <p class="overview-eyebrow">YOUR BUSINESS AT A GLANCE</p>
+          <h1>Welcome to GeekDex</h1>
+          <p>Start a sale, follow pending orders, collect customer credit, and check stock and GST from one place.</p>
+          <div class="overview-actions">
+            <a class="btn btn-primary" href="#new">Create an order</a>
+            <a class="btn btn-secondary" href="#orders">View orders</a>
+          </div>
+        </div>
+        <div class="overview-health" aria-live="polite">
+          <p class="overview-health-title">What needs attention</p>
+          <a href="#orders"><strong id="home-pending">—</strong><span>orders awaiting dispatch</span></a>
+          <a href="#audit"><strong id="home-low-stock">—</strong><span>products low or out of stock</span></a>
+          <a href="#audit"><strong id="home-gst">—</strong><span>invoice GST mismatches</span></a>
+        </div>
+      </div>
+
+      <div class="overview-section-heading">
+        <div><p class="overview-eyebrow">WORKSPACES</p><h2>Where would you like to go?</h2></div>
+        <p>Choose a task to open its workspace.</p>
+      </div>
+      <div class="overview-links">
+        <a class="overview-link" href="#new"><span class="overview-link-icon blue" aria-hidden="true">＋</span><strong>New sale</strong><span>Build a bill, apply a coupon, and place an order.</span><span class="overview-link-cta">Open point of sale</span></a>
+        <a class="overview-link" href="#orders"><span class="overview-link-icon purple" aria-hidden="true">▤</span><strong>Orders &amp; invoices</strong><span>Find orders, check dispatch, and print invoices.</span><span class="overview-link-cta">Open order history</span></a>
+        <a class="overview-link" href="#khata"><span class="overview-link-icon amber" aria-hidden="true">₹</span><strong>Customer khata</strong><span>Review credit balances and record payments.</span><span class="overview-link-cta">Open customer accounts</span></a>
+        <a class="overview-link" href="#audit"><span class="overview-link-icon teal" aria-hidden="true">✓</span><strong>Stock &amp; GST</strong><span>See sellable stock and reconcile invoice totals.</span><span class="overview-link-cta">Open audit</span></a>
+      </div>
+
+      <div class="overview-bottom">
+        <section class="panel overview-explainer" aria-labelledby="home-how-title">
+          <div class="panel-header"><div><h2 class="panel-title" id="home-how-title">How the numbers work</h2><p class="panel-desc">A quick guide to the summary above.</p></div></div>
+          <div class="overview-explainer-body">
+            <p><strong>Revenue</strong> is the total of active orders. The GST and discount figures come from those orders.</p>
+            <p><strong>Khata receivables</strong> is the amount customers still owe across their credit accounts.</p>
+            <p><strong>Sellable stock</strong> is physical stock less reserved units. The audit shows the details by product.</p>
+          </div>
+        </section>
+        <section class="panel activity-panel" aria-labelledby="home-activity-title">
+          <div class="panel-header"><div><h2 class="panel-title" id="home-activity-title">Recent activity</h2><p class="panel-desc">Latest order and account events.</p></div></div>
+          <div id="activity-feed" class="activity-feed" aria-live="polite"></div>
+        </section>
+      </div>
+    </section>
+
     <!-- TAB 1: NEW ORDER (POS) -->
-    <section id="view-new" class="tab-view">
+    <section id="view-new" class="tab-view" style="display:none">
       <div class="pos-layout">
         <!-- Left: Product Catalog -->
         <div class="panel">
@@ -401,15 +450,6 @@
         </div>
       </div>
 
-      <div class="panel activity-panel">
-        <div class="panel-header">
-          <div>
-            <h2 class="panel-title">Recent Activity</h2>
-            <p class="panel-desc">Latest order and account events recorded in the audit log.</p>
-          </div>
-        </div>
-        <div id="activity-feed" class="activity-feed" aria-live="polite"></div>
-      </div>
     </section>
   </main>
 
